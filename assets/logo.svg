@@ -1,0 +1,68 @@
+<svg viewBox="0 0 400 220" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Soft glow filter for the star -->
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  
+  <!-- Icon Group -->
+  <g transform="translate(0, 5)">
+    <!-- Girl (Pink/Magenta) -->
+    <!-- Head -->
+    <circle cx="170" cy="55" r="13" fill="#D81B60" />
+    <!-- Ponytail -->
+    <path d="M 159 52 C 146 47, 142 61, 155 61 C 159 61, 160 57, 159 52 Z" fill="#D81B60" />
+    <!-- Dress / Body -->
+    <path d="M 170 68 L 183 103 L 157 103 Z" fill="#D81B60" />
+    <!-- Left Arm (down/relaxed) -->
+    <path d="M 162 70 Q 152 83 158 90" fill="none" stroke="#D81B60" stroke-width="4" stroke-linecap="round" />
+    <!-- Right Arm (reaching up to the star) -->
+    <path d="M 178 70 C 188 63, 192 46, 196 33" fill="none" stroke="#D81B60" stroke-width="4.5" stroke-linecap="round" />
+    <!-- Legs -->
+    <line x1="164" y1="103" x2="164" y2="123" stroke="#D81B60" stroke-width="4" stroke-linecap="round" />
+    <line x1="176" y1="103" x2="176" y2="123" stroke="#D81B60" stroke-width="4" stroke-linecap="round" />
+    <!-- Feet -->
+    <path d="M 164 123 C 160 123, 158 126, 160 128" fill="none" stroke="#D81B60" stroke-width="4" stroke-linecap="round" />
+    <path d="M 176 123 C 176 123, 178 126, 180 128" fill="none" stroke="#D81B60" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Boy (Teal/Blue) -->
+    <!-- Head -->
+    <circle cx="230" cy="55" r="13" fill="#00838F" />
+    <!-- Hair spikes -->
+    <path d="M 221 47 Q 227 41 233 45 Q 237 43 239 49" fill="none" stroke="#00838F" stroke-width="3" stroke-linecap="round" />
+    <!-- Torso (Shirt) -->
+    <path d="M 222 68 H 238 L 242 93 H 218 Z" fill="#00838F" />
+    <!-- Shorts -->
+    <path d="M 220 93 H 240 L 242 106 H 232 V 100 H 228 V 106 H 218 Z" fill="#00838F" />
+    <!-- Right Arm (down/relaxed) -->
+    <path d="M 238 70 Q 248 83 242 90" fill="none" stroke="#00838F" stroke-width="4" stroke-linecap="round" />
+    <!-- Left Arm (reaching up to the star) -->
+    <path d="M 222 70 C 212 63, 208 46, 204 33" fill="none" stroke="#00838F" stroke-width="4.5" stroke-linecap="round" />
+    <!-- Legs -->
+    <line x1="223" y1="106" x2="223" y2="123" stroke="#00838F" stroke-width="4" stroke-linecap="round" />
+    <line x1="237" y1="106" x2="237" y2="123" stroke="#00838F" stroke-width="4" stroke-linecap="round" />
+    <!-- Feet -->
+    <path d="M 223 123 C 223 123, 221 126, 219 128" fill="none" stroke="#00838F" stroke-width="4" stroke-linecap="round" />
+    <path d="M 237 123 C 237 123, 239 126, 241 128" fill="none" stroke="#00838F" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Ground arch -->
+    <path d="M 140 133 Q 200 126 260 133" fill="none" stroke="#888888" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Star (Orange/Yellow Sparkle) -->
+    <g filter="url(#glow)">
+      <!-- Inner star -->
+      <path d="M 200 13 L 204 24 L 215 28 L 204 32 L 200 43 L 196 32 L 185 28 L 196 24 Z" fill="#FF8F00" />
+      <path d="M 200 18 L 202 25 L 209 28 L 202 31 L 200 38 L 198 31 L 191 28 L 198 25 Z" fill="#FFE082" />
+      <circle cx="200" cy="28" r="2.5" fill="#FFFFFF" />
+      <!-- Star rays/sparkles -->
+      <line x1="200" y1="8" x2="200" y2="48" stroke="#FF8F00" stroke-width="1.5" stroke-linecap="round" opacity="0.8" />
+      <line x1="180" y1="28" x2="220" y2="28" stroke="#FF8F00" stroke-width="1.5" stroke-linecap="round" opacity="0.8" />
+    </g>
+  </g>
+  
+  <!-- Text: Colégio Travessura -->
+  <text x="200" y="172" text-anchor="middle" font-family="'Quicksand', 'Fredoka', 'Nunito', 'Comfortaa', sans-serif" font-weight="700" font-size="28" fill="#5E35B1" letter-spacing="0.5">Colégio</text>
+  <text x="200" y="206" text-anchor="middle" font-family="'Quicksand', 'Fredoka', 'Nunito', 'Comfortaa', sans-serif" font-weight="800" font-size="30" fill="#EF6C00" letter-spacing="0.5">Travessura</text>
+</svg>
